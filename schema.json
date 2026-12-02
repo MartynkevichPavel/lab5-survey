@@ -3,7 +3,7 @@
     {"id": "clarity", "type": "int", "min": 1, "max": 5, "label": "Оцените понятность постановки"},
     {"id": "time_enough", "type": "bool", "label": "Достаточно ли было времени"},
     {"id": "overall", "type": "int", "min": 1, "max": 5, "label": "Общая оценка"},
-    {"id": "hardest", "type": "string", "label": "Что оказалось самым трудным"},
-    {"id": "improve", "type": "string", "label": "Что стоит улучшить в лабораторной"}
+    {"id": "hardest", "type": "string", "label": "Что вызвало наибольшие затруднения"},
+    {"id": "improve", "type": "string", "label": "Какие улучшения вы предложили бы"}
   ]
 }
