@@ -3,9 +3,11 @@
     {"id": "clarity", "type": "int", "min": 1, "max": 5, "label": "Оцените понятность постановки"},
     {"id": "time_enough", "type": "bool", "label": "Достаточно ли было времени"},
     {"id": "overall", "type": "int", "min": 1, "max": 5, "label": "Общая оценка"},
-    {"id": "hardest", "type": "string", "label": "Какие темы оказались самыми сложными"},
-    {"id": "improve", "type": "string", "label": "Что добавить в лабораторную"},
+HEAD
+    {"id": "hardest", "type": "string", "label": "Что вызвало наибольшие затруднения"},
+    {"id": "improve", "type": "string", "label": "Какие улучшения вы предложили бы"},
     {"id": "format", "type": "string", "label": "Удобный формат сдачи"},
     {"id": "teamwork", "type": "int", "min": 1, "max": 5, "label": "Оценка командной работы"}
+rephrase
   ]
 }
